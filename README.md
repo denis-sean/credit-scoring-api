@@ -1,5 +1,7 @@
 # Credit Scoring API
 
+🔗 **Live API:** https://credit-scoring-api-e1rc.onrender.com/docs
+
 A REST API that scores borrower creditworthiness on demand — built with FastAPI. Wraps a rule-based credit risk model as a callable service, complete with auto-generated interactive documentation.
 
 ## What It Does
